@@ -377,25 +377,7 @@ frontend/   React 18 · TypeScript · Vite · MapLibre GL JS · Tailwind CSS
 
 ---
 
-## Stage completion status
 
-| Stage | Name | Status |
-|---|---|---|
-| 1 | Website foundation & user login | ✅ Complete |
-| 2 | Farmer & policy management | ✅ Complete |
-| 3 | Satellite map & geographic monitoring | ✅ Complete |
-| 4 | Weather & flood simulation | ✅ Complete |
-| 5 | Sensor fault detection & trust scoring (LightGBM) | ✅ Complete |
-| 6 | Farm-level risk assessment (GP/Kriging, ERA5) | ✅ Complete |
-| 7 | Four AI agents (LangGraph) | ✅ Built — Command Centre → "Run agent investigation", `backend/app/services/agents` |
-| 8 | Claim calculation — deterministic engine + approvals | ✅ Backend complete |
-| 9 | Insurer claims review & simulated payments | ✅ Built — `/insurer/claims` |
-| 10–12 | Farmer tracking, audit, integration & demo | 🟡 Farmer claim views and disputes built; demo polish pending |
-| 11 | Audit console | ✅ Built — `/auditor/audit` (decision timeline, payments, agent runs) |
-| 13 | Farm-level 3D monitoring & rainfall simulation | 🟡 First version built — `/insurer/command` |
-| 14 | Basis risk monitor & sensor forensics | 🟡 Built — `/insurer/basis-risk`, Command Centre sensor panel |
-
----
 
 ## Run locally
 
